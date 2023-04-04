@@ -1,1 +1,0 @@
-[Automation time!](https://tenor.com/pt-BR/view/jim-carrey-fast-typing-speed-typing-keyboard-warrior-gif-17164338)
