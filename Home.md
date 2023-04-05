@@ -7,6 +7,7 @@ On-demand-provisioning is one of the many advantages of Cloud computing and when
 Let's start the step-by-step:
 
 1- Create a custom AWS Identity and Access Management (IAM) execution policy as https://github.com/paulagdsb/AWS_start-stop_ec2/blob/main/IAM_ec2-policy and function for your Lambda function;
+
 2- After that, we create the lambdas using: 
 
 TO START> https://github.com/paulagdsb/AWS_start-stop_ec2/blob/main/start-ec2-lambda-function 
@@ -21,6 +22,7 @@ IMPORTANT: Choose the limit time to 10 seconds and save, in this case you have t
 5- Under Programming pattern, choose Recurring programming and use the current informations:
 
 When the schedule type is **Rate-based programming**, in Rate expression, enter a rate value and choose a time interval in minutes, hours, or days.
+
 When the schedule type is a **Cron**-based schedule** (Adjust the expression to the needed time zone), for expression** Cron, enter an expression that tells Lambda when to stop your instance. For more information about expression syntax: https://docs.aws.amazon.com/AmazonCloudWatch/latest/events/ScheduledEvents.html
 
 6- On targets, choose your Lambda;
